@@ -1,7 +1,7 @@
 {
- "code": 16,
- "name": "1.0.16",
- "notes": "Design update: cleaner reviews, structure boxes, level colours and progress bars",
+ "code": 17,
+ "name": "1.0.17",
+ "notes": "Design update: Reviews and Learn buttons on Home, recent mistakes, grammar page tabs, Don't know button",
  "file": "Hashigo.apk",
  "size": 3605931
 }
