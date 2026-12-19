@@ -1,7 +1,7 @@
 {
- "code": 18,
- "name": "1.0.18",
- "notes": "New: \"Almost\" warning for one-letter typos, 3-step hints, review badge, text size, Library sorting",
+ "code": 19,
+ "name": "1.0.19",
+ "notes": "Polish: clearer wording across the app, American English throughout, tidier spacing",
  "file": "Hashigo.apk",
  "size": 3610027
 }
