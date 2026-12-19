@@ -1,7 +1,7 @@
 {
- "code": 15,
- "name": "1.0.15",
- "notes": "Big update: level tests, your path, wrap up, share progress, washi theme and more",
+ "code": 16,
+ "name": "1.0.16",
+ "notes": "Design update: cleaner reviews, structure boxes, level colours and progress bars",
  "file": "Hashigo.apk",
  "size": 3605931
 }
