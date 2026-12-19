@@ -1,7 +1,7 @@
 {
- "code": 10,
- "name": "1.0.10",
- "notes": "Hashigo now tells you when an update is ready",
+ "code": 11,
+ "name": "1.0.11",
+ "notes": "New: vocabulary, your own sentences, session summaries and 15 more grammar points",
  "file": "Hashigo.apk",
- "size": 3445901
+ "size": 3458260
 }
