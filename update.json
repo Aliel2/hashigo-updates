@@ -1,7 +1,7 @@
 {
- "code": 25,
- "name": "1.0.25",
- "notes": "Redesigned grammar pages: big header with cautions, structure, details, vocab coverage and a progress panel",
+ "code": 26,
+ "name": "1.0.26",
+ "notes": "25 more N4 grammar points, a Saved button on the Grammar tab, and fairer grading",
  "file": "Hashigo.apk",
- "size": 3638699
+ "size": 3642795
 }
