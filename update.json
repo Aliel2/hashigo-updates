@@ -1,7 +1,7 @@
 {
- "code": 40,
- "name": "1.0.40",
- "notes": "Grammar pages redesigned: three tabs, a full-width Learn or Quiz button, related grammar cards and an About section with an example",
+ "code": 41,
+ "name": "1.0.41",
+ "notes": "Related grammar cards now explain how each pair differs, plus 20 new N5 grammar points (これ・それ・あれ, 何, どこ, いくら and more)",
  "file": "Hashigo.apk",
- "size": 3704235
+ "size": 3712427
 }
