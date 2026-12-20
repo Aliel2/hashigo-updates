@@ -1,7 +1,7 @@
 {
- "code": 26,
- "name": "1.0.26",
- "notes": "25 more N4 grammar points, a Saved button on the Grammar tab, and fairer grading",
+ "code": 27,
+ "name": "1.0.27",
+ "notes": "Dashboard bell and notifications, editable dashboard, topic decks, Particle rush arcade and a cleaner grammar page",
  "file": "Hashigo.apk",
- "size": 3642795
+ "size": 3646891
 }
