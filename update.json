@@ -1,7 +1,7 @@
 {
- "code": 33,
- "name": "1.0.33",
- "notes": "New dashboard: Learn and Review cards open to show each deck, plus a words view for JLPT progress",
+ "code": 34,
+ "name": "1.0.34",
+ "notes": "20 new N4 grammar points (命令形, 出す, られる, がる, かしら and more), and every example now has unique context",
  "file": "Hashigo.apk",
- "size": 3675563
+ "size": 3679659
 }
