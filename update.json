@@ -1,7 +1,7 @@
 {
- "code": 38,
- "name": "1.0.38",
- "notes": "20 new N2 grammar points (くせに, どころではない, に決まっている, 末に, ようではないか and more)",
+ "code": 39,
+ "name": "1.0.39",
+ "notes": "Review sentences no longer split mid-word, deck covers show their labels again, and 20 new N3 words",
  "file": "Hashigo.apk",
- "size": 3700139
+ "size": 3704235
 }
