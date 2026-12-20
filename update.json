@@ -1,7 +1,7 @@
 {
- "code": 36,
- "name": "1.0.36",
- "notes": "20 new N3 grammar points (としても, なんて, ふりをする, 反面, ばいい and more) and a new N3 story",
+ "code": 37,
+ "name": "1.0.37",
+ "notes": "20 new N1 grammar points (はおろか, もさることながら, ずじまい, すら, ごとく and more) and long titles now fit the grammar page header",
  "file": "Hashigo.apk",
- "size": 3687851
+ "size": 3696043
 }
