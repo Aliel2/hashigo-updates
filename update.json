@@ -1,7 +1,7 @@
 {
- "code": 34,
- "name": "1.0.34",
- "notes": "20 new N4 grammar points (命令形, 出す, られる, がる, かしら and more), and every example now has unique context",
+ "code": 35,
+ "name": "1.0.35",
+ "notes": "40 new N5 words (family, body, seasons, weather, things around the house) and a menu on each Learn row",
  "file": "Hashigo.apk",
- "size": 3679659
+ "size": 3683755
 }
