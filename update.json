@@ -1,7 +1,7 @@
 {
- "code": 32,
- "name": "1.0.32",
- "notes": "20 new N5 grammar points: でした, なかった, くて, あまり〜ない, 方 and more",
+ "code": 33,
+ "name": "1.0.33",
+ "notes": "New dashboard: Learn and Review cards open to show each deck, plus a words view for JLPT progress",
  "file": "Hashigo.apk",
- "size": 3671467
+ "size": 3675563
 }
