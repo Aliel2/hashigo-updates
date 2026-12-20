@@ -1,7 +1,7 @@
 {
- "code": 29,
- "name": "1.0.29",
- "notes": "20 new N3 grammar points, a new N3 story, and a fix for the cut-off Wrap up button",
+ "code": 30,
+ "name": "1.0.30",
+ "notes": "Grammar pages and lists now follow the reference layout more closely",
  "file": "Hashigo.apk",
  "size": 3663275
 }
