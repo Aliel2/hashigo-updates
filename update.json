@@ -1,7 +1,7 @@
 {
- "code": 20,
- "name": "1.0.20",
- "notes": "Big update: notes, review grammar or words only, skip, study level, study time and 20 design touches",
+ "code": 21,
+ "name": "1.0.21",
+ "notes": "New: sentence of the day, answer history on item pages, this-week stats, Play all and more",
  "file": "Hashigo.apk",
- "size": 3610027
+ "size": 3614123
 }
