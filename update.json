@@ -1,7 +1,7 @@
 {
- "code": 44,
- "name": "1.0.44",
- "notes": "Learning new grammar now looks like its grammar page: navy header with a step bar, Meaning and Examples tabs, and a full-width Next button",
+ "code": 45,
+ "name": "1.0.45",
+ "notes": "Reviews look cleaner: the sentence sits centered and large, the area turns green or red, and buttons sit in a bar along the bottom, plus 12 new N2 grammar points",
  "file": "Hashigo.apk",
- "size": 3720619
+ "size": 3724715
 }
