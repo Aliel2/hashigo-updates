@@ -1,7 +1,7 @@
 {
- "code": 24,
- "name": "1.0.24",
- "notes": "Badges for your milestones and 25 new N4 grammar points",
+ "code": 25,
+ "name": "1.0.25",
+ "notes": "Redesigned grammar pages: big header with cautions, structure, details, vocab coverage and a progress panel",
  "file": "Hashigo.apk",
- "size": 3634603
+ "size": 3638699
 }
