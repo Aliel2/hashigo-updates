@@ -1,7 +1,7 @@
 {
- "code": 42,
- "name": "1.0.42",
- "notes": "Grammar pages look closer to the reference: lighter header type, bigger tabs, play buttons, an Add self-study sentence button, plus 20 new N4 grammar points",
+ "code": 43,
+ "name": "1.0.43",
+ "notes": "Write your own version of any example from its ⋮ menu, plus 20 new N3 words and a new N4 story",
  "file": "Hashigo.apk",
- "size": 3716523
+ "size": 3720619
 }
