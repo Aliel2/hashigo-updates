@@ -1,7 +1,7 @@
 {
- "code": 30,
- "name": "1.0.30",
- "notes": "Grammar pages and lists now follow the reference layout more closely",
+ "code": 31,
+ "name": "1.0.31",
+ "notes": "20 new N2 grammar points, and the study summary strip now has its own spot on the dashboard",
  "file": "Hashigo.apk",
- "size": 3663275
+ "size": 3671467
 }
