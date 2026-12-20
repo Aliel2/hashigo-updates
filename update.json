@@ -1,7 +1,7 @@
 {
- "code": 21,
- "name": "1.0.21",
- "notes": "New: sentence of the day, answer history on item pages, this-week stats, Play all and more",
+ "code": 22,
+ "name": "1.0.22",
+ "notes": "New: wrong answers explained, furigana button on review cards, evening streak reminder and more",
  "file": "Hashigo.apk",
  "size": 3614123
 }
