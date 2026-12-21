@@ -1,7 +1,7 @@
 {
- "code": 47,
- "name": "1.0.47",
- "notes": "Every lesson links to Tae Kim's guide (words link to Jisho), and a speaker button says each word aloud",
+ "code": 48,
+ "name": "1.0.48",
+ "notes": "New setting to hear each new word as its lesson opens, plus 20 new N4 words",
  "file": "Hashigo.apk",
- "size": 3728882
+ "size": 3732978
 }
