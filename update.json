@@ -1,7 +1,7 @@
 {
- "code": 72,
- "name": "1.0.72",
- "notes": "Update in one tap: downloads inside the app, then opens Android's installer",
+ "code": 73,
+ "name": "1.0.73",
+ "notes": "Lesson themes on the Grammar tab, Similar and Opposites on grammar pages, deck search",
  "file": "Hashigo.apk",
- "size": 3786226
+ "size": 3790394
 }
