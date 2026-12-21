@@ -1,7 +1,7 @@
 {
- "code": 77,
- "name": "1.0.77",
- "notes": "Cleaner layout across Dashboard, Grammar, Content, Decks and the side menu",
+ "code": 78,
+ "name": "1.0.78",
+ "notes": "Bookmark and info buttons on deck covers, one profile card on the Dashboard",
  "file": "Hashigo.apk",
  "size": 3802682
 }
