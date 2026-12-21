@@ -1,7 +1,7 @@
 {
- "code": 84,
- "name": "1.0.84",
- "notes": "New N2 grammar (てこそ, 甲斐がある, てはならない) and a pottery class story",
+ "code": 85,
+ "name": "1.0.85",
+ "notes": "Better English highlighting on example sentences, and three new words",
  "file": "Hashigo.apk",
  "size": 3810945
 }
