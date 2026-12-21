@@ -1,7 +1,7 @@
 {
- "code": 74,
- "name": "1.0.74",
- "notes": "New grammar for asking and choosing (どちら, どれ, をください), a bakery story and six new words",
+ "code": 75,
+ "name": "1.0.75",
+ "notes": "Example sentences now highlight the English word each grammar point carries",
  "file": "Hashigo.apk",
- "size": 3794490
+ "size": 3798586
 }
