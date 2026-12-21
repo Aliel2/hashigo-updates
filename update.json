@@ -1,7 +1,7 @@
 {
- "code": 76,
- "name": "1.0.76",
- "notes": "Your profile card now opens the side menu, plus まさか, ついに, わざわざ and a marathon story",
+ "code": 77,
+ "name": "1.0.77",
+ "notes": "Cleaner layout across Dashboard, Grammar, Content, Decks and the side menu",
  "file": "Hashigo.apk",
- "size": 3798586
+ "size": 3802682
 }
