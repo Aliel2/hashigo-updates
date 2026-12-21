@@ -1,7 +1,7 @@
 {
- "code": 46,
- "name": "1.0.46",
- "notes": "Grammar tab lessons show a progress strip colored by stage and a check when finished, plus a new N2 story",
+ "code": 47,
+ "name": "1.0.47",
+ "notes": "Every lesson links to Tae Kim's guide (words link to Jisho), and a speaker button says each word aloud",
  "file": "Hashigo.apk",
- "size": 3724715
+ "size": 3728882
 }
