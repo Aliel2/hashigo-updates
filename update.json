@@ -1,7 +1,7 @@
 {
- "code": 58,
- "name": "1.0.58",
- "notes": "8 new N3 grammar points, mostly linking words: つまり, なぜなら, ところが, それで, ただし, plus まで (even), ほうがましだ and たらいいのに",
+ "code": 59,
+ "name": "1.0.59",
+ "notes": "8 new N1 grammar points: ずとも, にたえない, をもってすれば, ばそれまでだ, ともあろう, とばかりに, ないまでも and を経て",
  "file": "Hashigo.apk",
  "size": 3753458
 }
