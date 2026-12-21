@@ -1,7 +1,7 @@
 {
- "code": 70,
- "name": "1.0.70",
- "notes": "7 new N3 grammar points, a Ready filter for stories, and 通り reworked as どおり",
+ "code": 71,
+ "name": "1.0.71",
+ "notes": "New Alphabet charts, and list chips now show when each item is due instead of \"Fresh\"",
  "file": "Hashigo.apk",
- "size": 3778034
+ "size": 3782130
 }
