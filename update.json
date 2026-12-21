@@ -1,7 +1,7 @@
 {
- "code": 69,
- "name": "1.0.69",
- "notes": "Stories show a reading time, plus 15 new N4 words and a new N2 story",
+ "code": 70,
+ "name": "1.0.70",
+ "notes": "7 new N3 grammar points, a Ready filter for stories, and 通り reworked as どおり",
  "file": "Hashigo.apk",
  "size": 3778034
 }
