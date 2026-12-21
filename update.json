@@ -1,7 +1,7 @@
 {
- "code": 71,
- "name": "1.0.71",
- "notes": "New Alphabet charts, and list chips now show when each item is due instead of \"Fresh\"",
+ "code": 72,
+ "name": "1.0.72",
+ "notes": "Update in one tap: downloads inside the app, then opens Android's installer",
  "file": "Hashigo.apk",
- "size": 3782130
+ "size": 3786226
 }
