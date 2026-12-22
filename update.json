@@ -1,7 +1,7 @@
 {
- "code": 95,
- "name": "1.0.95",
- "notes": "Update the story count in the README",
+ "code": 96,
+ "name": "1.0.96",
+ "notes": "Skip and revisit test questions, plus travel words and a ticket story",
  "file": "Hashigo.apk",
- "size": 3823233
+ "size": 3827329
 }
