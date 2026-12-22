@@ -1,7 +1,7 @@
 {
- "code": 90,
- "name": "1.0.90",
- "notes": "New N3 story, three words, and more accurate story word lists",
+ "code": 91,
+ "name": "1.0.91",
+ "notes": "Button bar now sits flush at the bottom, and two new N3 grammar points",
  "file": "Hashigo.apk",
  "size": 3819137
 }
