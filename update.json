@@ -1,7 +1,7 @@
 {
- "code": 94,
- "name": "1.0.94",
- "notes": "New grammar, words and a story, and a fix for Practice missed",
+ "code": 95,
+ "name": "1.0.95",
+ "notes": "Update the story count in the README",
  "file": "Hashigo.apk",
  "size": 3823233
 }
