@@ -1,7 +1,7 @@
 {
- "code": 91,
- "name": "1.0.91",
- "notes": "Button bar now sits flush at the bottom, and two new N3 grammar points",
+ "code": 92,
+ "name": "1.0.92",
+ "notes": "New review screen, four cram types, and word and resource checklists",
  "file": "Hashigo.apk",
- "size": 3819137
+ "size": 3823233
 }
