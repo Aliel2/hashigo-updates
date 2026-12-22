@@ -1,7 +1,7 @@
 {
- "code": 85,
- "name": "1.0.85",
- "notes": "Better English highlighting on example sentences, and three new words",
+ "code": 86,
+ "name": "1.0.86",
+ "notes": "New \"Words in this story\" list on every reading story",
  "file": "Hashigo.apk",
- "size": 3810945
+ "size": 3815041
 }
