@@ -1,7 +1,7 @@
 {
- "code": 99,
- "name": "1.0.99",
- "notes": "Lesson progress moves into the top bar, plus small layout fixes",
+ "code": 100,
+ "name": "1.0.100",
+ "notes": "Ask why an answer was wrong, and stop failing natural は/が answers",
  "file": "Hashigo.apk",
- "size": 3827329
+ "size": 3831425
 }
