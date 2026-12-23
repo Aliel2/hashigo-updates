@@ -1,7 +1,7 @@
 {
- "code": 101,
- "name": "1.0.101",
- "notes": "Play buttons turn into pause buttons while audio is playing",
+ "code": 102,
+ "name": "1.0.102",
+ "notes": "Resources tab in grammar lessons, and a tidier forecast legend",
  "file": "Hashigo.apk",
  "size": 3831425
 }
