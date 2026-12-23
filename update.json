@@ -1,7 +1,7 @@
 {
- "code": 114,
- "name": "1.0.114",
- "notes": "Back arrow, outlined dashboard cards and a plain Decks header",
+ "code": 115,
+ "name": "1.0.115",
+ "notes": "Sizes and spacing adjusted to match the reference screens",
  "file": "Hashigo.apk",
  "size": 3925916
 }
