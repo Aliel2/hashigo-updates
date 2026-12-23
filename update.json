@@ -1,7 +1,7 @@
 {
- "code": 100,
- "name": "1.0.100",
- "notes": "Ask why an answer was wrong, and stop failing natural は/が answers",
+ "code": 101,
+ "name": "1.0.101",
+ "notes": "Play buttons turn into pause buttons while audio is playing",
  "file": "Hashigo.apk",
  "size": 3831425
 }
