@@ -1,7 +1,7 @@
 {
- "code": 104,
- "name": "1.0.104",
- "notes": "Closer match on layout, type and the review screen",
+ "code": 105,
+ "name": "1.0.105",
+ "notes": "Closer match for Decks, the side menu and Search",
  "file": "Hashigo.apk",
  "size": 3921820
 }
