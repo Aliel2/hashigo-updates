@@ -1,7 +1,7 @@
 {
- "code": 102,
- "name": "1.0.102",
- "notes": "Resources tab in grammar lessons, and a tidier forecast legend",
+ "code": 103,
+ "name": "1.0.103",
+ "notes": "Lessons now have a daily finish line",
  "file": "Hashigo.apk",
  "size": 3831425
 }
