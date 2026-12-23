@@ -1,7 +1,7 @@
 {
- "code": 116,
- "name": "1.0.116",
- "notes": "Review screen sizing matched to the reference",
+ "code": 117,
+ "name": "1.0.117",
+ "notes": "Clearer wrong-answer explanation, faster search, leaner code",
  "file": "Hashigo.apk",
- "size": 3930012
+ "size": 3925916
 }
