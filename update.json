@@ -1,7 +1,7 @@
 {
- "code": 117,
- "name": "1.0.117",
- "notes": "Clearer wrong-answer explanation, faster search, leaner code",
+ "code": 118,
+ "name": "1.0.118",
+ "notes": "Cleaner answer screen: see at a glance why you were wrong",
  "file": "Hashigo.apk",
  "size": 3925916
 }
