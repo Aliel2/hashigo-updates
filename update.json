@@ -1,7 +1,7 @@
 {
- "code": 97,
- "name": "1.0.97",
- "notes": "New layouts for search, reading, tests and kana",
+ "code": 98,
+ "name": "1.0.98",
+ "notes": "Two-step Cram screen, Vocab header buttons, and clearer stage name",
  "file": "Hashigo.apk",
  "size": 3827329
 }
