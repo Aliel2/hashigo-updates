@@ -1,7 +1,7 @@
 {
- "code": 98,
- "name": "1.0.98",
- "notes": "Two-step Cram screen, Vocab header buttons, and clearer stage name",
+ "code": 99,
+ "name": "1.0.99",
+ "notes": "Lesson progress moves into the top bar, plus small layout fixes",
  "file": "Hashigo.apk",
  "size": 3827329
 }
