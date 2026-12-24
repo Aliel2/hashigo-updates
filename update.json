@@ -1,7 +1,7 @@
 {
- "code": 125,
- "name": "1.0.125",
- "notes": "Shorter lesson notes with no repeats",
+ "code": 126,
+ "name": "1.0.126",
+ "notes": "Fix the dashboard breaking on the History forecast",
  "file": "Hashigo.apk",
  "size": 3925916
 }
