@@ -1,7 +1,7 @@
 {
- "code": 129,
- "name": "1.0.129",
- "notes": "Tighter Details rows on grammar pages",
+ "code": 130,
+ "name": "1.0.130",
+ "notes": "Closer match on example cards and dashboard summary",
  "file": "Hashigo.apk",
  "size": 3925916
 }
