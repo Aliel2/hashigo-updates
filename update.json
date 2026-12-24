@@ -1,7 +1,7 @@
 {
- "code": 127,
- "name": "1.0.127",
- "notes": "Clearer dark mode picks and correct stage in results",
+ "code": 128,
+ "name": "1.0.128",
+ "notes": "Content screen spacing now matches",
  "file": "Hashigo.apk",
  "size": 3925916
 }
