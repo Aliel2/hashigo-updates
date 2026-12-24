@@ -1,7 +1,7 @@
 {
- "code": 126,
- "name": "1.0.126",
- "notes": "Fix the dashboard breaking on the History forecast",
+ "code": 127,
+ "name": "1.0.127",
+ "notes": "Clearer dark mode picks and correct stage in results",
  "file": "Hashigo.apk",
  "size": 3925916
 }
