@@ -1,7 +1,7 @@
 {
- "code": 128,
- "name": "1.0.128",
- "notes": "Content screen spacing now matches",
+ "code": 129,
+ "name": "1.0.129",
+ "notes": "Tighter Details rows on grammar pages",
  "file": "Hashigo.apk",
  "size": 3925916
 }
