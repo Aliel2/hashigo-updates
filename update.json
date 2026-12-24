@@ -1,7 +1,7 @@
 {
- "code": 122,
- "name": "1.0.122",
- "notes": "Simpler Settings",
+ "code": 123,
+ "name": "1.0.123",
+ "notes": "Fix \"Next review\" after a lesson and unreadable level tags",
  "file": "Hashigo.apk",
  "size": 3925916
 }
