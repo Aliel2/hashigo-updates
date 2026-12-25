@@ -1,7 +1,7 @@
 {
- "code": 158,
- "name": "1.0.158",
- "notes": "Japanese words no longer split across lines in cautions and \"Why?\"",
+ "code": 159,
+ "name": "1.0.159",
+ "notes": "Clearer \"Why?\" for い-adjectives used with なる and する",
  "file": "Hashigo.apk",
  "size": 3925985
 }
