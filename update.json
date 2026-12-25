@@ -1,7 +1,7 @@
 {
- "code": 156,
- "name": "1.0.156",
- "notes": "Japanese stays on one line on the wrong-answer card at large text",
+ "code": 157,
+ "name": "1.0.157",
+ "notes": "Update the README for the results list",
  "file": "Hashigo.apk",
  "size": 3925985
 }
