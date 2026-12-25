@@ -1,7 +1,7 @@
 {
- "code": 157,
- "name": "1.0.157",
- "notes": "Update the README for the results list",
+ "code": 158,
+ "name": "1.0.158",
+ "notes": "Japanese words no longer split across lines in cautions and \"Why?\"",
  "file": "Hashigo.apk",
  "size": 3925985
 }
