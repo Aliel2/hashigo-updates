@@ -1,7 +1,7 @@
 {
- "code": 147,
- "name": "1.0.147",
- "notes": "Green Next after a right answer; results lead with practicing misses",
+ "code": 148,
+ "name": "1.0.148",
+ "notes": "A perfect session no longer shows \"0 missed\"",
  "file": "Hashigo.apk",
  "size": 3921820
 }
