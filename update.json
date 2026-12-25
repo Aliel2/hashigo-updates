@@ -1,7 +1,7 @@
 {
- "code": 144,
- "name": "1.0.144",
- "notes": "\"Why?\" now just says why",
+ "code": 145,
+ "name": "1.0.145",
+ "notes": "Hints no longer give the answer away",
  "file": "Hashigo.apk",
  "size": 3921820
 }
