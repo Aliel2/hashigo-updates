@@ -1,7 +1,7 @@
 {
- "code": 148,
- "name": "1.0.148",
- "notes": "A perfect session no longer shows \"0 missed\"",
+ "code": 149,
+ "name": "1.0.149",
+ "notes": "Fix a typo in the explanation for なんか",
  "file": "Hashigo.apk",
  "size": 3921820
 }
