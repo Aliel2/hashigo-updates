@@ -1,7 +1,7 @@
 {
- "code": 145,
- "name": "1.0.145",
- "notes": "Hints no longer give the answer away",
+ "code": 146,
+ "name": "1.0.146",
+ "notes": "Behind-the-scenes cleanup",
  "file": "Hashigo.apk",
  "size": 3921820
 }
