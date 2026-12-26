@@ -1,7 +1,7 @@
 {
- "code": 179,
- "name": "2.0.0",
- "notes": "Hashigo 2.0: a town where people talk to you, and you answer out loud",
+ "code": 180,
+ "name": "2.0.1",
+ "notes": "Removed the town. Progress and the speaking exercises are back where they were",
  "file": "Hashigo.apk",
- "size": 12233840
+ "size": 11278597
 }
