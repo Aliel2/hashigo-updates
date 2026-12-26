@@ -1,7 +1,7 @@
 {
- "code": 165,
- "name": "1.0.165",
- "notes": "Japanese lines break between words, and drawings always match the sentence",
+ "code": 166,
+ "name": "1.0.166",
+ "notes": "A course where each lesson builds on the last, with drawings for almost every word",
  "file": "Hashigo.apk",
- "size": 7346587
+ "size": 9710930
 }
