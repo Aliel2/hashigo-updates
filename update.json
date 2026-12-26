@@ -1,7 +1,7 @@
 {
- "code": 178,
- "name": "1.0.178",
- "notes": "The unit button always leads somewhere, even when new words are on hold",
+ "code": 179,
+ "name": "2.0.0",
+ "notes": "Hashigo 2.0: a town where people talk to you, and you answer out loud",
  "file": "Hashigo.apk",
- "size": 11278597
+ "size": 12233840
 }
