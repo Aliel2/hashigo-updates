@@ -1,7 +1,7 @@
 {
- "code": 193,
- "name": "2.0.14",
- "notes": "New words get closer choices, so the quiz is a real test",
+ "code": 194,
+ "name": "2.0.15",
+ "notes": "Better choices for これ, この and ここ, and a tidier Say it yourself",
  "file": "Hashigo.apk",
  "size": 15466058
 }
