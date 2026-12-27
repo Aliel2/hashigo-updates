@@ -1,7 +1,7 @@
 {
- "code": 185,
- "name": "2.0.6",
- "notes": "57 new words, each with a drawing, and 31 more verb phrases",
+ "code": 186,
+ "name": "2.0.7",
+ "notes": "More right answers accepted, harder test choices, and no confusing drawings",
  "file": "Hashigo.apk",
- "size": 15915805
+ "size": 15515794
 }
