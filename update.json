@@ -1,7 +1,7 @@
 {
- "code": 194,
- "name": "2.0.15",
- "notes": "Better choices for これ, この and ここ, and a tidier Say it yourself",
+ "code": 195,
+ "name": "2.0.16",
+ "notes": "Safer progress, complete backups, and 51 everyday words",
  "file": "Hashigo.apk",
- "size": 15466058
+ "size": 15474250
 }
