@@ -1,7 +1,7 @@
 {
- "code": 191,
- "name": "2.0.12",
- "notes": "See how look-alike grammar differs, for every N5 to N3 pair",
+ "code": 192,
+ "name": "2.0.13",
+ "notes": "Look-alike grammar explained in N2 and N1 too",
  "file": "Hashigo.apk",
- "size": 15461962
+ "size": 15466058
 }
