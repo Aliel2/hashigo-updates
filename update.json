@@ -1,7 +1,7 @@
 {
- "code": 184,
- "name": "2.0.5",
- "notes": "57 new words, 79 new drawings, and undoing a card no longer loses a question",
+ "code": 185,
+ "name": "2.0.6",
+ "notes": "57 new words, each with a drawing, and 31 more verb phrases",
  "file": "Hashigo.apk",
- "size": 15223516
+ "size": 15915805
 }
