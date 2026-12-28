@@ -1,7 +1,7 @@
 {
- "code": 200,
- "name": "2.0.21",
- "notes": "Smoother flow, and drawings that match the sentence",
+ "code": 201,
+ "name": "2.0.22",
+ "notes": "Drawings checked sentence by sentence, and voice in many more places",
  "file": "Hashigo.apk",
- "size": 15498826
+ "size": 15453333
 }
