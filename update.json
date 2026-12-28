@@ -1,7 +1,7 @@
 {
- "code": 201,
- "name": "2.0.22",
- "notes": "Drawings checked sentence by sentence, and voice in many more places",
+ "code": 202,
+ "name": "2.0.23",
+ "notes": "A third example sentence for all 260 N3 words",
  "file": "Hashigo.apk",
- "size": 15453333
+ "size": 15465621
 }
